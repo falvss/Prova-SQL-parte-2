@@ -1,0 +1,135 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "Comparativo",
+  "position": {
+    "x": 33,
+    "y": 376,
+    "z": 1,
+    "width": 1210,
+    "height": 234,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Resumo"
+                    }
+                  },
+                  "Property": "Curso"
+                }
+              },
+              "queryRef": "Resumo.Curso",
+              "nativeQueryRef": "Curso"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Resumo"
+                    }
+                  },
+                  "Property": "Total de matrículas"
+                }
+              },
+              "queryRef": "Resumo.Total de matrículas",
+              "nativeQueryRef": "Total de matrículas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Resumo"
+                    }
+                  },
+                  "Property": "Aprovação entre avaliadas"
+                }
+              },
+              "queryRef": "Resumo.Aprovação entre avaliadas",
+              "nativeQueryRef": "Aprovação entre avaliadas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Resumo"
+                    }
+                  },
+                  "Property": "Evasão de matrículas"
+                }
+              },
+              "queryRef": "Resumo.Evasão de matrículas",
+              "nativeQueryRef": "Evasão de matrículas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Resumo"
+                    }
+                  },
+                  "Property": "Alerta de frequência"
+                }
+              },
+              "queryRef": "Resumo.Alerta de frequência",
+              "nativeQueryRef": "Alerta de frequência"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Resumo"
+                    }
+                  },
+                  "Property": "Cobertura de bolsas"
+                }
+              },
+              "queryRef": "Resumo.Cobertura de bolsas",
+              "nativeQueryRef": "Cobertura de bolsas"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "textSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "Subtitulo",
+  "position": {
+    "x": 35,
+    "y": 82,
+    "z": 1,
+    "width": 850,
+    "height": 42,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Diretoria de ensino   /   Ano letivo de 2026   /   Base fictícia",
+                    "textStyle": {
+                      "fontSize": "15pt",
+                      "color": "#31566E",
+                      "fontFamily": "Segoe UI Semibold"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "Rodape",
+  "position": {
+    "x": 34,
+    "y": 628,
+    "z": 1,
+    "width": 1210,
+    "height": 72,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Aprovação considera avaliadas. Alerta considera cursando com frequência registrada abaixo de 75% no numerador. Bolsas incluem qualquer desconto positivo.",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#31566E",
+                      "fontFamily": "Segoe UI Semibold"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

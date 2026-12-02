@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "FiltroSemestre",
+  "position": {
+    "x": 937,
+    "y": 27,
+    "width": 310,
+    "height": 99,
+    "tabOrder": 12,
+    "z": 2
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Resumo"
+                    }
+                  },
+                  "Property": "Semestre"
+                }
+              },
+              "queryRef": "Resumo.Semestre",
+              "nativeQueryRef": "Semestre"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
